@@ -6,7 +6,8 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@ohos/mqtt": "^2.0.18"
-  }
+    "@ohos/mqtt": "^2.0.26"
+  },
+  "devDependencies": {},
+  "dynamicDependencies": {}
 }
-
